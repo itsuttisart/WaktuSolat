@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Google Apps Script Page</title>
+</head>
+<body>
+    <div id="content"></div>
+
+    <script>
+        fetch('https://script.google.com/macros/s/AKfycbyzwxhw4Hqyxx6ySx3L-DETy1euJWeIPBIjj61agyEYiKU8d3QQHWYHPrDoHs_wwJAF/exec')
+            .then(response => response.json())
+            .then(data => {
+                // Display your data or do whatever you need here
+                document.getElementById('content').innerHTML = JSON.stringify(data);
+            })
+            .catch(error => console.error('Error:', error));
+    </script>
+</body>
+</html>
